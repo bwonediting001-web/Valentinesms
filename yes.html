@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yay!</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffe6e6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    color: #d63384;
+    text-align: center;
+    overflow: hidden;
+}
+
+.heart {
+    position: fixed;
+    bottom: -20px;
+    font-size: 20px;
+    animation: floatUp 6s linear infinite;
+    color: #ff4d6d;
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(0); opacity: 1; }
+    100% { transform: translateY(-110vh); opacity: 0; }
+}
+
+h1 { font-size: 2.6em; }
+p { font-size: 1.6em; }
+img { max-width: 280px; margin: 20px 0; }
+</style>
+</head>
+
+<body>
+
+<h1>Yah! 🥰😇</h1>
+<h2>Best decision ever! 🥳</h2>
+
+<img src="https://media.giphy.com/media/3o7TKz9bX9v8Z8Z8Z8/giphy.gif">
+
+<p>They say a mother’s love is irreplaceable, but the way you care for me—watching over my happiness and protecting my peace—proves that you are a gift I never expected but always needed. You are my heartbeat. I want to spend the rest of my life trying to make you as happy as you make me.....I love you Itu ❤️‍🩹</p>
+
+<script>
+setInterval(() => {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "❤️";
+    heart.style.left = Math.random() * 100 + "vw";
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 6000);
+}, 400);
+</script>
+
+</body>
+</html>
